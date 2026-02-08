@@ -1,0 +1,7 @@
+node_modules
+.env
+data-node/
+data/
+meili_data_v1.12/
+logs/
+api/logs/
